@@ -116,6 +116,17 @@ export function Footer() {
           <p className="text-[11px] text-white/20 font-[var(--font-mono)]">
             CIN: U29100KA1998PTC023456 | ISO 9001:2015
           </p>
+          <p className="text-[11px] text-white/20 font-[var(--font-mono)]">
+            Powered by{" "}
+            <a
+              href="https://magnuscopo.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              Magnuscopo
+            </a>
+          </p>
         </div>
       </div>
     </footer>
