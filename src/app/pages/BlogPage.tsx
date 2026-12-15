@@ -164,6 +164,41 @@ const blogPosts: BlogPost[] = [
         <p className="w-full font-semibold text-[#1E3A5F] p-4 rounded border border-[#FF6B35] bg-orange-50/50">Is your plant struggling with grid synchronization or aging controls? Reach out to the Texron Power Plant Systems team to discuss a customized AVR and excitation upgrade strategy built for optimum cost, minimum downtime, and designed to keep your unit stable, compliant, and online. Contact us at <a href="mailto:info@texronpower.com" className="text-[#FF6B35] hover:underline">info@texronpower.com</a> or call +91 89040 17774.</p>
       </>
     )
+  },
+  {
+    id: "electrical-installations-power-plants-industries",
+    title: "Electrical Installations for Power Plants & Industries",
+    metaDesc: "Explore the electrical engineering, equipment, cabling, and EPC services needed to plan and install reliable power plant and industrial electrical systems.",
+    readTime: "4 minutes",
+    category: "Electrical & EPC",
+    content: (
+      <>
+        <p className="mb-6">Mechanical and civil works are the most visible parts of power plant construction, but electrical systems are just as essential. They connect equipment, distribute power, protect people and assets, and help the plant operate reliably.</p>
+        <p className="mb-8">Electrical installation planning begins early—with site conditions and soil resistivity—and continues through plant layout, earthing design, equipment selection, cabling, installation, and commissioning.</p>
+
+        <h3 className="text-[22px] font-semibold text-[#1E3A5F] mt-8 mb-4">Planning the Electrical Infrastructure</h3>
+        <p className="mb-4">A coordinated design considers geographical conditions, plant orientation, soil resistivity, the earthing method, the plant earthing grid, and earth-pit locations. It also accounts for the electrical capacity and equipment required across the site, including:</p>
+        <ul className="list-disc pl-5 mb-8 space-y-2">
+          <li>Plant base-MVA calculations and station transformers with on-load tap changers (OLTC)</li>
+          <li>Outdoor VCBs, high-tension isolators, lightning arresters, current transformers, and potential transformers</li>
+          <li>Substation structures and control and protection panels</li>
+        </ul>
+
+        <h3 className="text-[22px] font-semibold text-[#1E3A5F] mt-8 mb-4">Power Distribution, Cabling, and Earthing</h3>
+        <p className="mb-4">Power evacuation and distribution may involve medium-voltage panels, distribution transformers, LT PCC and MCC panels, and drive panels for process areas. Plant lighting and essential backup systems—such as battery banks, chargers, and UPS—also need to be planned as part of the complete installation.</p>
+        <p className="mb-8">Connecting panels, transformers, motors, and distribution boards requires appropriately engineered HT and LT power cables, control and instrumentation cables, cable trays, and equipment earthing using GI or copper strips.</p>
+
+        <h3 className="text-[22px] font-semibold text-[#1E3A5F] mt-8 mb-4">A Coordinated EPC Approach</h3>
+        <p className="mb-4">Texron provides an integrated Engineering, Procurement, and Consultancy (EPC) solution for electrical construction and installation. Engineering work includes developing the plant layout, planning underground and overhead cable-tray routes, and estimating the materials required for construction.</p>
+        <p className="mb-4">Detailed engineering also covers cable sizing, technical data-sheet evaluation, cable schedules, bills of materials, and procurement planning for HT and LT cables. Coordinating these activities helps align equipment, routes, and materials with the project design.</p>
+
+        <h3 className="text-[22px] font-semibold text-[#1E3A5F] mt-8 mb-4">Panels and Turbine Control Packages</h3>
+        <p className="mb-4">Texron's in-house team designs, engineers, and manufactures MV panels, LT ACB panels, MCC panels, lighting distribution boards, VFD panels, and automatic rotor-resistance starter panels for slip-ring motors. The scope can also include procurement of battery chargers, battery banks, UPS systems, and plant lighting.</p>
+        <p className="mb-8">For turbine control packages, Texron provides solutions that include generator metering, relay protection and synchronizing panels, turbine governor and supervisory panels, and excitation cum AVR panels.</p>
+
+        <p className="w-full font-semibold text-[#1E3A5F] p-4 rounded border border-[#FF6B35] bg-orange-50/50">From electrical engineering and equipment supply to installation planning, Texron brings these project requirements together as a complete electrical construction and installation solution for power plants and industries.</p>
+      </>
+    )
   }
 ];
 
